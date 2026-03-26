@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ChatSaude.API/ChatSaude.API.csproj" />
+    <Project Path="src/ChatSaude.Application/ChatSaude.Application.csproj" />
+    <Project Path="src/ChatSaude.Domain/ChatSaude.Domain.csproj" />
+    <Project Path="src/ChatSaude.Infrastructure/ChatSaude.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ChatSaude.Application.Tests/ChatSaude.Application.Tests.csproj" />
+    <Project Path="tests/ChatSaude.Domain.Tests/ChatSaude.Domain.Tests.csproj" />
+    <Project Path="tests/ChatSaude.Infrastructure.Tests/ChatSaude.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
