@@ -24,4 +24,11 @@ Thumbs.db
 
 # IDE
 .idea/
+.vscode/
 *.swp
+
+# Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
+*.env.local
